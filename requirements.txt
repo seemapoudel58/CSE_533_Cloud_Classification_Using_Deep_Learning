@@ -1,0 +1,11 @@
+httpx
+ipykernel
+langgraph
+matplotlib
+numpy>=2.0  # np.bitwise_count in 02_data_preprocessing.ipynb
+pandas
+pillow
+pillow-heif
+python-dotenv
+torch
+torchvision
