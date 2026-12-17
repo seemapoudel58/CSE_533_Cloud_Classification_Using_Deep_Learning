@@ -6,7 +6,7 @@ We trained a baseline convolutional neural network (CNN) and a custom Vision Tra
 
 **ConvNeXt-Tiny** correctly classified 258 of 456 held-out CCSN images (56.58%) in the selected run. On the team's phone photos, it classified 59 of 172 correctly (34.30%). The drop shows how difficult it was to transfer performance from the benchmark to everyday photographs.
 
-[Final report](docs/report/CSE533_Cloud_Classification_Report.docx) · [Presentation](docs/report/CSE533_Cloud_Classification_Presentation.pptx) · [Training guide](models/README.md)
+[Training guide](models/README.md)
 
 ## Models and results
 
@@ -42,8 +42,6 @@ The [exploratory analysis](notebooks/01_exploratory_data_analysis.ipynb) examine
 | Reserved CCSN split | 456 |
 
 ResNet-18 and ConvNeXt-Tiny split the training pool into 1,455 training and 364 validation images. The custom ViT uses 1,547 training and 272 validation images. The field photographs are evaluated separately.
-
-[Split manifest](data/processed/splits.csv) · [Excluded images](data/processed/removed.csv) · [Preprocessing settings](data/processed/preprocessing_meta.json) · [Field manifest](results/full_team/field_manifest.csv)
 
 ## Getting started
 
@@ -96,4 +94,4 @@ The [annotation script](scripts/annotate_images.py) sends selected photos to Gem
 
 ## Project team
 
-Rosie Xin, Seema Poudel, Manuja Koirala and Bhuwan Thapa completed this project for CSE 533 at Miami University. The [final report](docs/report/CSE533_Cloud_Classification_Report.docx) describes each contributor's work, additional experiments and limitations.
+Rosie Xin, Seema Poudel, Manuja Koirala and Bhuwan Thapa completed this project for CSE 533 at Miami University. The final report describes each contributor's work, additional experiments and limitations.
